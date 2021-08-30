@@ -7,4 +7,4 @@ This wiki is designed to explain core functionalities of this library, as well a
 
 Click any of the links on the side to view the needed information.
 
-**This library is licensed under the MIT License.**
+**This library is licensed under the GPL v3 License.** Previously under the MIT License (up until v1.1.0).
